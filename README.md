@@ -8,10 +8,11 @@ concepts:
 - cross-validation
 - resampling methods (bootstrapping)
 - best-subset selection
-- classification
+- logistic regression
 
 Packages used:
 - caret
 - leaps
 - lmtest
+- bestglm
 
