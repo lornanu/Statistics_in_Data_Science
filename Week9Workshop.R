@@ -23,7 +23,7 @@ data(Weekly)
 #|--------------------------------------------------------------------------------|
 #| Direction | Direction of market return that week                   | Binary    |
 #|--------------------------------------------------------------------------------|
-'
+
 
 #------  Data Preparation -------
 data <- Weekly #remove today variable
