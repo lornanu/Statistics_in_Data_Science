@@ -2,27 +2,27 @@ library(ISLR)
 library(leaps) #need leaps for bestglm
 library(bestglm)
 data(Weekly)
-'-----------------------------------------------------------------------------| 
-|Variable |	  Description                              | Data Type            |
-|-----------------------------------------------------------------------------|
-|Year.    | Year data point recorded                   | Numerical            |
-|-----------------------------------------------------------------------------| 
-|Lag1	    | Percentage return one week ago.            | Numerical            |
-|-----------------------------------------------------------------------------| 
-|Lag2	    | Percentage return two weeks ago.           | Numerical            |
-|-----------------------------------------------------------------------------| 
-|Lag3	    | Percentage return three weeks ago          | Numerical            |
-|-----------------------------------------------------------------------------|   
-|Lag4	    | Percentage return four weeks ago.          | Numerical            |
-|---------------------------------------------------------------------------- |
-|Lag5	    | Percentage return five weeks ago.          | Numerical            |
-|-----------------------------------------------------------------------------|
-|Volume	  | Average no. of shares traded (in billions) that week | Numerical  |
-|-----------------------------------------------------------------------------|
-|Today	  | Percentage return that week	               | Numerical            |
-|-----------------------------------------------------------------------------|
-|Direction|	Direction of market return that week       | (converted to) Binary|
-|-----------------------------------------------------------------------------| 
+#|--------------------------------------------------------------------------------|
+#| Variable  | Description                                            | Data Type |
+#|--------------------------------------------------------------------------------|
+#| Year      | Year data point recorded                               | Numerical |
+#|--------------------------------------------------------------------------------|
+#| Lag1      | Percentage return one week ago                         | Numerical |
+#|--------------------------------------------------------------------------------|
+#| Lag2      | Percentage return two weeks ago                        | Numerical |
+#|--------------------------------------------------------------------------------|
+#| Lag3      | Percentage return three weeks ago                      | Numerical |
+#|--------------------------------------------------------------------------------|
+#| Lag4      | Percentage return four weeks ago                       | Numerical |
+#|--------------------------------------------------------------------------------|
+#| Lag5      | Percentage return five weeks ago                       | Numerical |
+#|--------------------------------------------------------------------------------|
+#| Volume    | Average no. of shares traded (in billions) that week   | Numerical |
+#|--------------------------------------------------------------------------------|
+#| Today     | Percentage return that week                            | Numerical |
+#|--------------------------------------------------------------------------------|
+#| Direction | Direction of market return that week                   | Binary    |
+#|--------------------------------------------------------------------------------|
 '
 
 #------  Data Preparation -------
